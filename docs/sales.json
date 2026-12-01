@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:45:17.605416Z",
+  "generated_at": "2026-12-01T05:24:28.667074Z",
   "sales": [
     {
       "brand_en": "",
@@ -217,7 +217,7 @@
       "sale_url": "https://milloarchive.com/",
       "banner_url": "https://milloarchive.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
       "status": "sale",
-      "discount": 12,
+      "discount": 0,
       "region": "KR",
       "sale_type": "SALE"
     },
@@ -270,7 +270,7 @@
       "brand_ko": "에퓨레",
       "official_url": "https://www.epure.co.kr/",
       "sale_url": "https://www.epure.co.kr/",
-      "banner_url": "https://www.epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
+      "banner_url": "https://epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -413,7 +413,7 @@
       "brand_ko": "포트오브콜",
       "official_url": "https://portofcall.co.kr/",
       "sale_url": "https://portofcall.co.kr/",
-      "banner_url": "https://portofcall.co.kr/web/upload/category/editor/2026/11/23/b7564160722168e73623ed662fb86fee.jpg",
+      "banner_url": "https://portofcall.co.kr/web/upload/category/editor/2026/12/01/d055301d0bd8c2f5bd4034f917295444.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -479,20 +479,9 @@
       "brand_ko": "미치코런던 코시노",
       "official_url": "https://michiko-london.kr/",
       "sale_url": "https://michiko-london.kr/",
-      "banner_url": "https://www.michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
+      "banner_url": "https://michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
       "status": "sale",
       "discount": 0,
-      "region": "KR",
-      "sale_type": "SALE"
-    },
-    {
-      "brand_en": "",
-      "brand_ko": "테켓",
-      "official_url": "https://te-ket.com",
-      "sale_url": "https://te-ket.com",
-      "banner_url": "https://te-ket.com/web/upload/share-image-1-989b3380991003c25a3b155513efd426.jpg",
-      "status": "sale",
-      "discount": 60,
       "region": "KR",
       "sale_type": "SALE"
     },
