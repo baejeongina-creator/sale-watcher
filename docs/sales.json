@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:49:29.739126Z",
+  "generated_at": "2026-12-04T14:14:29.339307Z",
   "sales": [
     {
       "brand_en": "",
@@ -138,7 +138,7 @@
       "brand_ko": "오픈와이와이",
       "official_url": "http://open-yy.com/",
       "sale_url": "http://open-yy.com/",
-      "banner_url": "https://cafe24.poxo.com/ec01/theopenproduct/p1p7L96QYgpvk7KwZPVnPw72oGqTs6KY3O2E2OOjpmNZJQQWdaYN3w+prh2Hy01deH55bnvRC1g9VOwsW9utEw==/_/open-yy//main/_banner_id10415_%EB%A9%94%EC%9D%B84.jpg",
+      "banner_url": "https://cafe24.poxo.com/ec01/theopenproduct/p1p7L96QYgpvk7KwZPVnPw72oGqTs6KY3O2E2OOjpmNZJQQWdaYN3w+prh2Hy01deH55bnvRC1g9VOwsW9utEw==/_/open-yy//main/_banner_id10544_main.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -160,7 +160,7 @@
       "brand_ko": "몽돌",
       "official_url": "https://mongdolstore.com/",
       "sale_url": "https://mongdolstore.com/",
-      "banner_url": "https://www.mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
+      "banner_url": "https://mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
       "status": "sale",
       "discount": 72,
       "region": "KR",
@@ -237,7 +237,7 @@
       "brand_ko": "밀로아카이브",
       "official_url": "https://milloarchive.com/",
       "sale_url": "https://milloarchive.com/",
-      "banner_url": "https://www.milloarchive.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
+      "banner_url": "https://milloarchive.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -292,7 +292,7 @@
       "brand_ko": "에퓨레",
       "official_url": "https://www.epure.co.kr/",
       "sale_url": "https://www.epure.co.kr/",
-      "banner_url": "https://www.epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
+      "banner_url": "https://epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
