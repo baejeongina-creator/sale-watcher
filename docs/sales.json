@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:00:46.206806Z",
+  "generated_at": "2026-12-05T22:11:11.237289Z",
   "sales": [
     {
       "brand_en": "",
@@ -237,7 +237,7 @@
       "brand_ko": "밀로아카이브",
       "official_url": "https://milloarchive.com/",
       "sale_url": "https://milloarchive.com/",
-      "banner_url": "https://milloarchive.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
+      "banner_url": "https://millowomen.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -615,6 +615,17 @@
       "status": "invalid_url",
       "discount": 0,
       "region": "KR",
+      "sale_type": "SALE"
+    },
+    {
+      "brand_en": "",
+      "brand_ko": "자라",
+      "official_url": "https://www.zara.com/",
+      "sale_url": "https://www.zara.com/",
+      "banner_url": "",
+      "status": "error",
+      "discount": 0,
+      "region": "GLOBAL",
       "sale_type": "SALE"
     },
     {
