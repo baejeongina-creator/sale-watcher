@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:23:34.723712Z",
+  "generated_at": "2026-12-05T15:00:46.206806Z",
   "sales": [
     {
       "brand_en": "",
@@ -94,7 +94,7 @@
       "brand_ko": "썬번프로젝트",
       "official_url": "https://sunburnproject.com/",
       "sale_url": "https://sunburnproject.com/",
-      "banner_url": "https://sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
+      "banner_url": "https://www.sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
       "status": "sale",
       "discount": 10,
       "region": "KR",
@@ -292,7 +292,7 @@
       "brand_ko": "우마뭉",
       "official_url": "https://umarmung.kr/",
       "sale_url": "https://umarmung.kr/",
-      "banner_url": "https://umarmung.kr/web/upload/share-image-1-e650cd298bb344b4c07d5473f910080e.jpg",
+      "banner_url": "https://www.umarmung.kr/web/upload/share-image-1-e650cd298bb344b4c07d5473f910080e.jpg",
       "status": "sale",
       "discount": 60,
       "region": "KR",
