@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:08:44.882149Z",
+  "generated_at": "2026-12-09T19:50:32.556501Z",
   "sales": [
     {
       "brand_en": "",
@@ -94,7 +94,7 @@
       "brand_ko": "썬번프로젝트",
       "official_url": "https://sunburnproject.com/",
       "sale_url": "https://sunburnproject.com/",
-      "banner_url": "https://sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
+      "banner_url": "https://www.sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
       "status": "sale",
       "discount": 10,
       "region": "KR",
@@ -149,7 +149,7 @@
       "brand_ko": "몽돌",
       "official_url": "https://mongdolstore.com/",
       "sale_url": "https://mongdolstore.com/",
-      "banner_url": "https://www.mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
+      "banner_url": "https://mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
       "status": "sale",
       "discount": 72,
       "region": "KR",
@@ -171,7 +171,7 @@
       "brand_ko": "인사일런스",
       "official_url": "https://www.insilence.co.kr/",
       "sale_url": "https://www.insilence.co.kr/",
-      "banner_url": "https://insilence.co.kr/web/product/big/202609/697abe374d20223fa5f3c64c3db466ed.jpg",
+      "banner_url": "https://cafe24img.poxo.com/insilence1/web/product/big/202609/697abe374d20223fa5f3c64c3db466ed.jpg",
       "status": "sale",
       "discount": 80,
       "region": "KR",
@@ -237,7 +237,7 @@
       "brand_ko": "밀로아카이브",
       "official_url": "https://milloarchive.com/",
       "sale_url": "https://milloarchive.com/",
-      "banner_url": "https://milloarchive.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
+      "banner_url": "https://millowomen.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -292,7 +292,7 @@
       "brand_ko": "우마뭉",
       "official_url": "https://umarmung.kr/",
       "sale_url": "https://umarmung.kr/",
-      "banner_url": "https://www.umarmung.kr/web/upload/share-image-1-e650cd298bb344b4c07d5473f910080e.jpg",
+      "banner_url": "https://umarmung.kr/web/upload/share-image-1-e650cd298bb344b4c07d5473f910080e.jpg",
       "status": "sale",
       "discount": 60,
       "region": "KR",
@@ -490,7 +490,7 @@
       "brand_ko": "미치코런던 코시노",
       "official_url": "https://michiko-london.kr/",
       "sale_url": "https://michiko-london.kr/",
-      "banner_url": "https://michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
+      "banner_url": "https://www.michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -512,11 +512,11 @@
       "brand_ko": "아틀리에 나인",
       "official_url": "https://www.nain.co.kr",
       "sale_url": "https://www.nain.co.kr",
-      "banner_url": "https://www.nain.co.kr/shopimages/byyj1/all_og__20230714141615php59aZlP.jpg",
-      "status": "sale",
-      "discount": 60,
+      "banner_url": "",
+      "status": "error",
+      "discount": 0,
       "region": "KR",
-      "sale_type": "OUTLET"
+      "sale_type": "SALE"
     },
     {
       "brand_en": "",
@@ -615,6 +615,17 @@
       "status": "invalid_url",
       "discount": 0,
       "region": "KR",
+      "sale_type": "SALE"
+    },
+    {
+      "brand_en": "",
+      "brand_ko": "자라",
+      "official_url": "https://www.zara.com/",
+      "sale_url": "https://www.zara.com/",
+      "banner_url": "",
+      "status": "error",
+      "discount": 0,
+      "region": "GLOBAL",
       "sale_type": "SALE"
     },
     {
