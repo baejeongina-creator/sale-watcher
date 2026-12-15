@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:20:47.173049Z",
+  "generated_at": "2026-12-15T09:14:52.855937Z",
   "sales": [
     {
       "brand_en": "",
@@ -149,7 +149,7 @@
       "brand_ko": "몽돌",
       "official_url": "https://mongdolstore.com/",
       "sale_url": "https://mongdolstore.com/",
-      "banner_url": "https://www.mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
+      "banner_url": "https://mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
       "status": "sale",
       "discount": 72,
       "region": "KR",
@@ -316,7 +316,7 @@
       "sale_url": "https://lowclassic.com/",
       "banner_url": "https://lowclassic.com/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
       "status": "sale",
-      "discount": 0,
+      "discount": 50,
       "region": "KR",
       "sale_type": "SEASON OFF"
     },
@@ -393,7 +393,7 @@
       "sale_url": "https://gbh.kr/",
       "banner_url": "https://cdn.imweb.me/upload/S20260211533a0fa9f6bfc/de4c99cddbb0d.png",
       "status": "sale",
-      "discount": 15,
+      "discount": 38,
       "region": "KR",
       "sale_type": "SALE"
     },
@@ -580,7 +580,7 @@
       "sale_url": "https://overdueflair.com",
       "banner_url": "https://overdueflair.com/web/upload/share-image-1-56123f34fa6544f424170309c4a85329.jpg",
       "status": "sale",
-      "discount": 80,
+      "discount": 20,
       "region": "KR",
       "sale_type": "SALE"
     },
@@ -591,7 +591,7 @@
       "sale_url": "https://the-barnnet.com",
       "banner_url": "https://thebarnnet.cafe24.com/web/img/seo_img.jpg",
       "status": "sale",
-      "discount": 10,
+      "discount": 60,
       "region": "KR",
       "sale_type": "SALE"
     },
