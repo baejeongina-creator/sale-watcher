@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:29:57.901998Z",
+  "generated_at": "2026-12-16T16:37:19.725364Z",
   "sales": [
     {
       "brand_en": "",
@@ -96,7 +96,7 @@
       "sale_url": "https://sunburnproject.com/",
       "banner_url": "https://sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
       "status": "sale",
-      "discount": 10,
+      "discount": 0,
       "region": "KR",
       "sale_type": "SALE"
     },
@@ -171,7 +171,7 @@
       "brand_ko": "인사일런스",
       "official_url": "https://www.insilence.co.kr/",
       "sale_url": "https://www.insilence.co.kr/",
-      "banner_url": "https://insilence.co.kr/web/product/big/202609/697abe374d20223fa5f3c64c3db466ed.jpg",
+      "banner_url": "https://www.insilence.co.kr/web/product/big/202609/697abe374d20223fa5f3c64c3db466ed.jpg",
       "status": "sale",
       "discount": 80,
       "region": "KR",
@@ -281,7 +281,7 @@
       "brand_ko": "에퓨레",
       "official_url": "https://www.epure.co.kr/",
       "sale_url": "https://www.epure.co.kr/",
-      "banner_url": "https://epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
+      "banner_url": "https://www.epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -523,11 +523,11 @@
       "brand_ko": "아틀리에 나인",
       "official_url": "https://www.nain.co.kr",
       "sale_url": "https://www.nain.co.kr",
-      "banner_url": "https://www.nain.co.kr/shopimages/byyj1/all_og__20230714141615php59aZlP.jpg",
-      "status": "sale",
-      "discount": 60,
+      "banner_url": "",
+      "status": "error",
+      "discount": 0,
       "region": "KR",
-      "sale_type": "SEASON OFF"
+      "sale_type": "SALE"
     },
     {
       "brand_en": "",
@@ -567,11 +567,11 @@
       "brand_ko": "108파운드",
       "official_url": "https://108pound.com",
       "sale_url": "https://108pound.com",
-      "banner_url": "https://ecimg.cafe24img.com/pg1910b38338439015/company108/web/upload/category/editor/2025/06/19/3dfa89b3fab3e626125d05feb93bf06f.gif",
+      "banner_url": "https://ecimg.cafe24img.com/pg1910b38338439015/company108/web/product/big/20261012/74d073d25d1993095971be78c489db0d.jpg",
       "status": "sale",
-      "discount": 10,
+      "discount": 0,
       "region": "KR",
-      "sale_type": "SALE"
+      "sale_type": "SEASON OFF"
     },
     {
       "brand_en": "",
@@ -626,6 +626,17 @@
       "status": "invalid_url",
       "discount": 0,
       "region": "KR",
+      "sale_type": "SALE"
+    },
+    {
+      "brand_en": "",
+      "brand_ko": "자라",
+      "official_url": "https://www.zara.com/",
+      "sale_url": "https://www.zara.com/",
+      "banner_url": "",
+      "status": "error",
+      "discount": 0,
+      "region": "GLOBAL",
       "sale_type": "SALE"
     },
     {
