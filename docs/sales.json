@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:02:40.137287Z",
+  "generated_at": "2026-12-17T12:11:49.655280Z",
   "sales": [
     {
       "brand_en": "",
@@ -314,7 +314,7 @@
       "brand_ko": "로우 클래식",
       "official_url": "https://lowclassic.com/",
       "sale_url": "https://lowclassic.com/",
-      "banner_url": "https://lowclassic.com/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
+      "banner_url": "https://www.lowclassic.com/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -490,7 +490,7 @@
       "brand_ko": "미치코런던 코시노",
       "official_url": "https://michiko-london.kr/",
       "sale_url": "https://michiko-london.kr/",
-      "banner_url": "https://michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
+      "banner_url": "https://www.michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -534,7 +534,7 @@
       "brand_ko": "르하스",
       "official_url": "https://l-has.com",
       "sale_url": "https://l-has.com",
-      "banner_url": "https://l-has.com/web/upload/share-image-1-71679f17f30f8891192e37e433b1d7e8.JPG",
+      "banner_url": "https://l-has.co.kr/web/upload/share-image-1-71679f17f30f8891192e37e433b1d7e8.JPG",
       "status": "sale",
       "discount": 0,
       "region": "KR",
