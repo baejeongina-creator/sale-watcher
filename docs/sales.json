@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:46:36.787875Z",
+  "generated_at": "2026-12-20T02:59:51.173751Z",
   "sales": [
     {
       "brand_en": "",
@@ -69,17 +69,6 @@
     },
     {
       "brand_en": "",
-      "brand_ko": "시눈",
-      "official_url": "https://sinoon.co.kr/",
-      "sale_url": "https://sinoon.co.kr/",
-      "banner_url": "https://sinoonlab.cafe24.com/web/upload/category/editor/2023/01/logo(black).jpg",
-      "status": "sale",
-      "discount": 70,
-      "region": "KR",
-      "sale_type": "SEASON OFF"
-    },
-    {
-      "brand_en": "",
       "brand_ko": "낫유어로즈",
       "official_url": "https://notyourrose.com/",
       "sale_url": "https://notyourrose.com/",
@@ -94,7 +83,7 @@
       "brand_ko": "썬번프로젝트",
       "official_url": "https://sunburnproject.com/",
       "sale_url": "https://sunburnproject.com/",
-      "banner_url": "https://www.sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
+      "banner_url": "https://sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -149,7 +138,7 @@
       "brand_ko": "몽돌",
       "official_url": "https://mongdolstore.com/",
       "sale_url": "https://mongdolstore.com/",
-      "banner_url": "https://mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
+      "banner_url": "https://www.mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
       "status": "sale",
       "discount": 72,
       "region": "KR",
@@ -281,7 +270,7 @@
       "brand_ko": "에퓨레",
       "official_url": "https://www.epure.co.kr/",
       "sale_url": "https://www.epure.co.kr/",
-      "banner_url": "https://www.epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
+      "banner_url": "https://epure.co.kr/web/upload/share-image-1-f35aca149ecf66ead4f7a9b4051da292.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -314,7 +303,7 @@
       "brand_ko": "로우 클래식",
       "official_url": "https://lowclassic.com/",
       "sale_url": "https://lowclassic.com/",
-      "banner_url": "https://lowclassic.co.kr/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
+      "banner_url": "https://www.lowclassic.com/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -490,7 +479,7 @@
       "brand_ko": "미치코런던 코시노",
       "official_url": "https://michiko-london.kr/",
       "sale_url": "https://michiko-london.kr/",
-      "banner_url": "https://michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
+      "banner_url": "https://www.michiko-london.kr/web/upload/share-image-1-2c3f6f49e417b26872b939ad47bcf895.png",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -523,11 +512,11 @@
       "brand_ko": "아틀리에 나인",
       "official_url": "https://www.nain.co.kr",
       "sale_url": "https://www.nain.co.kr",
-      "banner_url": "",
-      "status": "error",
-      "discount": 0,
+      "banner_url": "https://www.nain.co.kr/shopimages/byyj1/all_og__20230714141615php59aZlP.jpg",
+      "status": "sale",
+      "discount": 60,
       "region": "KR",
-      "sale_type": "SALE"
+      "sale_type": "SEASON OFF"
     },
     {
       "brand_en": "",
@@ -615,17 +604,6 @@
       "status": "invalid_url",
       "discount": 0,
       "region": "KR",
-      "sale_type": "SALE"
-    },
-    {
-      "brand_en": "",
-      "brand_ko": "자라",
-      "official_url": "https://www.zara.com/",
-      "sale_url": "https://www.zara.com/",
-      "banner_url": "",
-      "status": "error",
-      "discount": 0,
-      "region": "GLOBAL",
       "sale_type": "SALE"
     },
     {
