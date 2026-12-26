@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:20:52.445074Z",
+  "generated_at": "2026-12-26T17:13:47.632122Z",
   "sales": [
     {
       "brand_en": "",
@@ -138,7 +138,7 @@
       "brand_ko": "던스트",
       "official_url": "https://dunststudio.com/",
       "sale_url": "https://dunststudio.com/",
-      "banner_url": "https://dunststudio.com/web/upload/share-image-1-a1cab1f48f65b7e8c30cc8fdafcf4a6a.jpg",
+      "banner_url": "https://www.dunststudio.com/web/upload/share-image-1-a1cab1f48f65b7e8c30cc8fdafcf4a6a.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -292,7 +292,7 @@
       "brand_ko": "우마뭉",
       "official_url": "https://umarmung.kr/",
       "sale_url": "https://umarmung.kr/",
-      "banner_url": "https://umarmung.kr/web/upload/share-image-1-e650cd298bb344b4c07d5473f910080e.jpg",
+      "banner_url": "https://www.umarmung.kr/web/upload/share-image-1-e650cd298bb344b4c07d5473f910080e.jpg",
       "status": "sale",
       "discount": 60,
       "region": "KR",
