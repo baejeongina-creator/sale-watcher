@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:28:28.351294Z",
+  "generated_at": "2026-12-27T19:23:38.003308Z",
   "sales": [
     {
       "brand_en": "",
@@ -171,7 +171,7 @@
       "brand_ko": "인사일런스",
       "official_url": "https://www.insilence.co.kr/",
       "sale_url": "https://www.insilence.co.kr/",
-      "banner_url": "https://www.insilence.co.kr/web/product/big/202609/697abe374d20223fa5f3c64c3db466ed.jpg",
+      "banner_url": "https://insilence.co.kr/web/product/big/202609/697abe374d20223fa5f3c64c3db466ed.jpg",
       "status": "sale",
       "discount": 80,
       "region": "KR",
@@ -626,17 +626,6 @@
       "status": "invalid_url",
       "discount": 0,
       "region": "KR",
-      "sale_type": "SALE"
-    },
-    {
-      "brand_en": "",
-      "brand_ko": "자라",
-      "official_url": "https://www.zara.com/",
-      "sale_url": "https://www.zara.com/",
-      "banner_url": "",
-      "status": "error",
-      "discount": 0,
-      "region": "GLOBAL",
       "sale_type": "SALE"
     },
     {
