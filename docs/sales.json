@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:31:32.024708Z",
+  "generated_at": "2026-12-28T10:43:52.926934Z",
   "sales": [
     {
       "brand_en": "",
@@ -94,7 +94,7 @@
       "brand_ko": "썬번프로젝트",
       "official_url": "https://sunburnproject.com/",
       "sale_url": "https://sunburnproject.com/",
-      "banner_url": "https://sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
+      "banner_url": "https://www.sunburnproject.com/web/upload/share-image-1-3d5a32e7c4c089a64451e215a8d06856.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -149,7 +149,7 @@
       "brand_ko": "몽돌",
       "official_url": "https://mongdolstore.com/",
       "sale_url": "https://mongdolstore.com/",
-      "banner_url": "https://mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
+      "banner_url": "https://www.mongdolstore.com/web/upload/share-image-1-c98cfbb254692dd2748b80b396c7045b.jpg",
       "status": "sale",
       "discount": 72,
       "region": "KR",
@@ -314,7 +314,7 @@
       "brand_ko": "로우 클래식",
       "official_url": "https://lowclassic.com/",
       "sale_url": "https://lowclassic.com/",
-      "banner_url": "https://lowclassic.com/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
+      "banner_url": "https://lowclassic.co.kr/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -393,9 +393,9 @@
       "sale_url": "https://gbh.kr/",
       "banner_url": "https://cdn.imweb.me/upload/S20260211533a0fa9f6bfc/de4c99cddbb0d.png",
       "status": "sale",
-      "discount": 70,
+      "discount": 38,
       "region": "KR",
-      "sale_type": "SEASON OFF"
+      "sale_type": "SALE"
     },
     {
       "brand_en": "",
@@ -481,7 +481,7 @@
       "sale_url": "https://siyazu.co.kr/",
       "banner_url": "https://siyazu.co.kr/web/upload/og_image2.jpg",
       "status": "sale",
-      "discount": 60,
+      "discount": 50,
       "region": "KR",
       "sale_type": "CLEARANCE"
     },
