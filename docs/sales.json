@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:36:58.496798Z",
+  "generated_at": "2027-01-01T19:22:33.145071Z",
   "sales": [
     {
       "brand_en": "",
@@ -578,7 +578,7 @@
       "brand_ko": "오버듀플레어",
       "official_url": "https://overdueflair.com",
       "sale_url": "https://overdueflair.com",
-      "banner_url": "https://www.overdueflair.com/web/upload/share-image-1-56123f34fa6544f424170309c4a85329.jpg",
+      "banner_url": "https://overdueflair.com/web/upload/share-image-1-56123f34fa6544f424170309c4a85329.jpg",
       "status": "sale",
       "discount": 20,
       "region": "KR",
@@ -626,17 +626,6 @@
       "status": "invalid_url",
       "discount": 0,
       "region": "KR",
-      "sale_type": "SALE"
-    },
-    {
-      "brand_en": "",
-      "brand_ko": "자라",
-      "official_url": "https://www.zara.com/",
-      "sale_url": "https://www.zara.com/",
-      "banner_url": "",
-      "status": "error",
-      "discount": 0,
-      "region": "GLOBAL",
       "sale_type": "SALE"
     },
     {
