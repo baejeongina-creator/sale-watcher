@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:22:33.145071Z",
+  "generated_at": "2027-01-02T01:51:15.479279Z",
   "sales": [
     {
       "brand_en": "",
@@ -116,7 +116,7 @@
       "brand_ko": "스컬프터",
       "official_url": "https://sculptor-worldwide.com/",
       "sale_url": "https://sculptor-worldwide.com/",
-      "banner_url": "",
+      "banner_url": "http://sculptor-worldwide.com/cdn/shop/files/0b3bb991276f221a9a3455ef59bd5115.jpg?v=1744076387",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -138,7 +138,7 @@
       "brand_ko": "던스트",
       "official_url": "https://dunststudio.com/",
       "sale_url": "https://dunststudio.com/",
-      "banner_url": "https://dunststudio.com/web/upload/share-image-1-a1cab1f48f65b7e8c30cc8fdafcf4a6a.jpg",
+      "banner_url": "https://www.dunststudio.com/web/upload/share-image-1-a1cab1f48f65b7e8c30cc8fdafcf4a6a.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -237,7 +237,7 @@
       "brand_ko": "밀로아카이브",
       "official_url": "https://milloarchive.com/",
       "sale_url": "https://milloarchive.com/",
-      "banner_url": "https://milloarchive.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
+      "banner_url": "https://www.milloarchive.com/web/upload/share-image-1-a6b826993a8dc6132fb7b225fd0b7d2e.jpg",
       "status": "sale",
       "discount": 0,
       "region": "KR",
@@ -314,7 +314,7 @@
       "brand_ko": "로우 클래식",
       "official_url": "https://lowclassic.com/",
       "sale_url": "https://lowclassic.com/",
-      "banner_url": "https://lowclassic.com/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
+      "banner_url": "https://lowclassic.co.kr/web/upload/share-image-1-639b19bf74127399eaa9a5b3f9d2df7d.jpg",
       "status": "sale",
       "discount": 50,
       "region": "KR",
@@ -336,7 +336,7 @@
       "brand_ko": "르",
       "official_url": "https://le-official.co.kr/",
       "sale_url": "https://le-official.co.kr/",
-      "banner_url": "https://le-official.co.kr/web/upload/share-image-1-ebc975eafae2ceb9bb52da9c45d4f6db.jpg",
+      "banner_url": "https://www.le-official.co.kr/web/upload/share-image-1-ebc975eafae2ceb9bb52da9c45d4f6db.jpg",
       "status": "sale",
       "discount": 90,
       "region": "KR",
@@ -534,11 +534,11 @@
       "brand_ko": "아틀리에 나인",
       "official_url": "https://www.nain.co.kr",
       "sale_url": "https://www.nain.co.kr",
-      "banner_url": "",
-      "status": "error",
-      "discount": 0,
+      "banner_url": "https://www.nain.co.kr/shopimages/byyj1/all_og__20230714141615php59aZlP.jpg",
+      "status": "sale",
+      "discount": 60,
       "region": "KR",
-      "sale_type": "SALE"
+      "sale_type": "SEASON OFF"
     },
     {
       "brand_en": "",
